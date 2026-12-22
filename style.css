@@ -1,0 +1,282 @@
+
+/* =================================
+   SAVEURS DU CAMPUS - UIYA
+   Feuille de style principale
+================================= */
+
+/* 1. Variables de couleurs */
+:root {
+    --bordeaux: #6D263D;
+    --corail: #C96B55;
+    --creme: #F5E9DF;
+    --fond: #FFF9F3;
+    --blanc: #FFFFFF;
+    --texte: #292321;
+    --gris: #777777;
+    --ombre: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* 2. Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 3. En-tête et navigation */
+header {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blanc);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--creme);
+}
+
+/* 4. Titres et sections */
+h1, h2, h3 {
+    color: var(--bordeaux);
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+section {
+    padding: 55px 7%;
+}
+
+.section-titre {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 5. Accueil */
+.hero {
+    min-height: 420px;
+    background-color: var(--creme);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-contenu {
+    max-width: 750px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+/* 6. Boutons */
+.btn {
+    display: inline-block;
+    background-color: var(--corail);
+    color: var(--blanc);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--bordeaux);
+}
+
+.btn-secondaire {
+    background-color: var(--bordeaux);
+}
+
+/* 7. Cartes des plats */
+.plats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.carte-plat {
+    background-color: var(--blanc);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--ombre);
+    transition: transform 0.3s;
+}
+
+.carte-plat:hover {
+    transform: translateY(-5px);
+}
+
+.carte-plat img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.carte-plat h3,
+.carte-plat p {
+    margin: 12px 15px;
+}
+
+.prix {
+    color: var(--corail);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* 8. Formulaires */
+.formulaire {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: var(--blanc);
+    border-radius: 10px;
+    box-shadow: var(--ombre);
+}
+
+.form-groupe {
+    margin-bottom: 18px;
+}
+
+.form-groupe label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-groupe input,
+.form-groupe textarea,
+.form-groupe select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DDDDDD;
+    border-radius: 5px;
+    outline: none;
+}
+
+.form-groupe input:focus,
+.form-groupe textarea:focus,
+.form-groupe select:focus {
+    border-color: var(--corail);
+}
+
+/* 9. Tableau du panier */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--blanc);
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #EEEEEE;
+    text-align: left;
+}
+
+th {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+}
+
+/* 10. Pied de page */
+footer {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* 11. Adaptation aux téléphones */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+
+    .formulaire {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
