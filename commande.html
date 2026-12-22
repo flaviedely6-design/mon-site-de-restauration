@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commande - Saveurs du Campus</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Passer une commande</h1>
+    </header>
+
+    <main>
+        <form action="../php/traiter_commande.php" method="POST">
+
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" required>
+
+            <label for="livraison">Mode de récupération</label>
+            <select id="livraison" name="mode_livraison" required>
+                <option value="">Choisir</option>
+                <option value="retrait">Click & Collect</option>
+                <option value="livraison">Livraison à la résidence UIYA</option>
+            </select>
+
+            <label for="adresse">Lieu de livraison</label>
+            <input type="text" id="adresse" name="adresse">
+
+            <label for="paiement">Mode de paiement</label>
+            <select id="paiement" name="mode_paiement" required>
+                <option value="">Choisir</option>
+                <option value="orange_money">Orange Money</option>
+                <option value="mtn_momo">MTN Mobile Money</option>
+                <option value="wave">Wave</option>
+                <option value="especes">Espèces</option>
+            </select>
+
+            <button type="submit">Confirmer la commande</button>
+        </form>
+    </main>
+</body>
+</html>
